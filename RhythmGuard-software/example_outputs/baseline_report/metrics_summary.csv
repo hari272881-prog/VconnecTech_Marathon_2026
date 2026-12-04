@@ -1,0 +1,10 @@
+metric,display_name,mean,sample_sd,unit
+accuracy_percent,Accuracy,96.70211312322665,0.4274599580190474,percent
+balanced_accuracy_percent,Balanced accuracy,94.99777690928822,0.2424571019547424,percent
+macro_f1_percent,Macro F1,95.70789492767254,0.5236944715752551,percent
+N_F1,N F1,97.77351560051558,0.2977640174049212,percent
+non_N_F1,Non-N F1,93.64227425482947,0.7498303360714342,percent
+non_N_precision,Non-N precision,96.05946596656713,1.9616322637941255,percent
+non_N_recall,Non-N recall,91.36250832274077,0.5436503816774304,percent
+weighted_f1_percent,Weighted F1,96.6763273923367,0.41772477179130485,percent
+MCC,MCC,0.914787130177129,0.010952419481950268,unitless

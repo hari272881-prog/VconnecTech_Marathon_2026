@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "loss_custom": 1.4642549753189087,
+  "loss_Keras": 1.4642549753189087,
+  "max_weight_BN_difference": 0.0,
+  "optimizer_iterations": 1
+}

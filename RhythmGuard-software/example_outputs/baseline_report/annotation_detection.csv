@@ -1,0 +1,12 @@
+annotation,test_support_per_seed,correct_binary_label_recall_mean_percent,sample_sd_percent,interpretation
+A,1508,79.73032714412024,1.2052436675699014,Predicted non-N; not subtype recognition
+E,1,0.0,0.0,Predicted non-N; not subtype recognition
+F,287,46.225319396051106,1.6466256537465525,Predicted non-N; not subtype recognition
+J,51,7.843137254901961,10.3754953375082,Predicted non-N; not subtype recognition
+L,3435,99.01989325570112,0.3876755818619821,Predicted non-N; not subtype recognition
+N,30457,98.63304549583567,0.7101788604466788,Predicted N
+Q,7,76.19047619047619,8.24786098842322,Predicted non-N; not subtype recognition
+R,2781,95.27747812537457,0.7681395167211914,Predicted non-N; not subtype recognition
+V,2684,98.36065573770492,0.2957248112218279,Predicted non-N; not subtype recognition
+a,47,56.737588652482266,8.858153189217585,Predicted non-N; not subtype recognition
+j,213,0.3129890453834116,0.27105646440827497,Predicted non-N; not subtype recognition

@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "validation_date_utc": "2026-12-04",
+  "environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "packages": {
+      "numpy": "2.0.1",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.7.2",
+      "matplotlib": "3.10.9",
+      "tensorflow-cpu": "2.20.0",
+      "keras": "3.12.4"
+    }
+  },
+  "fresh_environments": [
+    {
+      "kind": "core_only_no_tensorflow",
+      "test_cases_passed": 10,
+      "native_cases_skipped": 2,
+      "dependency_check": "PASS"
+    },
+    {
+      "kind": "tensorflow_cpu",
+      "test_cases_passed": 12,
+      "native_cases_skipped": 0,
+      "dependency_check": "PASS"
+    }
+  ],
+  "executed_checks": {
+    "saved_baseline_verification": "PASS, 553 pinned files and 41471 test beats per seed",
+    "native_vs_numpy_models_checked": 69,
+    "synthetic_inputs_per_model": 8,
+    "max_absolute_score_difference": 2.6777050693427285e-07,
+    "classes_agree_all_models": true,
+    "synthetic_training_update_vs_native_keras": "PASS",
+    "optimizer_model_bn_reset": "PASS",
+    "native_serialization_reload": "PASS",
+    "raw_csv_json_prepare_to_predict_smoke": "PASS on synthetic data only; no clinical accuracy evidence",
+    "incomplete_dataset_training_rejected": "PASS",
+    "custom_checkpoint_export_helper": "PASS",
+    "archive_extraction_and_commands_from_unrelated_cwd": "PASS: verify, demo, report in core-only environment",
+    "git_add_commit_clone_roundtrip": "PASS: baseline verification after simulated autocrlf=true staging"
+  },
+  "not_executed": [
+    "Full-cohort raw ECG feature reconstruction and inference",
+    "Full end-to-end training with this portable wrapper",
+    "Fresh native Windows or macOS execution",
+    "FPGA or quantized inference"
+  ],
+  "qualifications": "Native checks use saved checkpoints on synthetic inputs; stored-prediction reports are historical research evidence. No synthetic training artifacts replace the supplied research models."
+}

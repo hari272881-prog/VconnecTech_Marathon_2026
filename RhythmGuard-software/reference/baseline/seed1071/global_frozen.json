@@ -1,0 +1,12 @@
+{
+  "model_sha256": "02ab4c95d117166c2131ce96a7b7efad9ffa8991113ceca16b799c91cfd31489",
+  "updates": 1400,
+  "elapsed_seconds": 19.29806300002383,
+  "reload_verified": true,
+  "class_counts": [
+    38067,
+    12910
+  ],
+  "selected_used_DS2": false,
+  "plan_sha256": "18a6b303e1b1e131149748b816dfe0e2a76c05bd95c40306ad33667344a03722"
+}

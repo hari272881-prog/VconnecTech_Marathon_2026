@@ -1,0 +1,58 @@
+[
+  {
+    "updates": 100,
+    "mean_last100_batch_loss": 0.606321071088314
+  },
+  {
+    "updates": 200,
+    "mean_last100_batch_loss": 0.4997910317778587
+  },
+  {
+    "updates": 300,
+    "mean_last100_batch_loss": 0.4192024302482605
+  },
+  {
+    "updates": 400,
+    "mean_last100_batch_loss": 0.34220705926418304
+  },
+  {
+    "updates": 500,
+    "mean_last100_batch_loss": 0.29166256755590436
+  },
+  {
+    "updates": 600,
+    "mean_last100_batch_loss": 0.257653499096632
+  },
+  {
+    "updates": 700,
+    "mean_last100_batch_loss": 0.2322144715487957
+  },
+  {
+    "updates": 800,
+    "mean_last100_batch_loss": 0.21067005917429923
+  },
+  {
+    "updates": 900,
+    "mean_last100_batch_loss": 0.19275867342948913
+  },
+  {
+    "updates": 1000,
+    "mean_last100_batch_loss": 0.178768829703331
+  },
+  {
+    "updates": 1100,
+    "mean_last100_batch_loss": 0.16797073416411876
+  },
+  {
+    "updates": 1200,
+    "mean_last100_batch_loss": 0.15752839550375938
+  },
+  {
+    "updates": 1300,
+    "mean_last100_batch_loss": 0.14936766535043716
+  },
+  {
+    "updates": 1400,
+    "mean_last100_batch_loss": 0.14276173777878284
+  }
+]

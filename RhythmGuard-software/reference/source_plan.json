@@ -1,0 +1,1345 @@
+{
+  "name": "five_minute_original_vs_record_swap",
+  "model": "original derivative+RR binary1223params; no onehot change",
+  "seeds": [
+    1070,
+    1071,
+    1072
+  ],
+  "test_records": {
+    "original": [
+      100,
+      103,
+      105,
+      111,
+      113,
+      117,
+      121,
+      123,
+      200,
+      202,
+      210,
+      212,
+      213,
+      214,
+      219,
+      221,
+      222,
+      228,
+      231,
+      232,
+      233,
+      234
+    ],
+    "swapped": [
+      100,
+      103,
+      105,
+      111,
+      113,
+      117,
+      121,
+      123,
+      124,
+      200,
+      202,
+      210,
+      212,
+      213,
+      214,
+      219,
+      221,
+      228,
+      231,
+      232,
+      233
+    ]
+  },
+  "global_training_records": {
+    "original": [
+      101,
+      106,
+      108,
+      109,
+      112,
+      114,
+      115,
+      116,
+      118,
+      119,
+      122,
+      124,
+      201,
+      203,
+      205,
+      207,
+      208,
+      209,
+      215,
+      220,
+      223,
+      230
+    ],
+    "swapped": [
+      101,
+      106,
+      108,
+      109,
+      112,
+      114,
+      115,
+      116,
+      118,
+      119,
+      122,
+      201,
+      203,
+      205,
+      207,
+      208,
+      209,
+      215,
+      220,
+      222,
+      223,
+      230,
+      234
+    ]
+  },
+  "common_test_records": [
+    100,
+    103,
+    105,
+    111,
+    113,
+    117,
+    121,
+    123,
+    200,
+    202,
+    210,
+    212,
+    213,
+    214,
+    219,
+    221,
+    228,
+    231,
+    232,
+    233
+  ],
+  "partitions": [
+    {
+      "record": 100,
+      "partitions": {
+        "selection_train": {
+          "examples": 295,
+          "class_counts": [
+            292,
+            3
+          ],
+          "subtype_counts": {
+            "N": 292,
+            "A": 3
+          }
+        },
+        "selection_validation": {
+          "examples": 72,
+          "class_counts": [
+            71,
+            1
+          ],
+          "subtype_counts": {
+            "N": 71,
+            "A": 1
+          }
+        },
+        "adaptation": {
+          "examples": 369,
+          "class_counts": [
+            365,
+            4
+          ],
+          "subtype_counts": {
+            "N": 365,
+            "A": 4
+          }
+        },
+        "test": {
+          "examples": 1900,
+          "class_counts": [
+            1870,
+            30
+          ],
+          "subtype_counts": {
+            "N": 1870,
+            "A": 29,
+            "V": 1
+          }
+        }
+      }
+    },
+    {
+      "record": 103,
+      "partitions": {
+        "selection_train": {
+          "examples": 280,
+          "class_counts": [
+            280,
+            0
+          ],
+          "subtype_counts": {
+            "N": 280
+          }
+        },
+        "selection_validation": {
+          "examples": 71,
+          "class_counts": [
+            71,
+            0
+          ],
+          "subtype_counts": {
+            "N": 71
+          }
+        },
+        "adaptation": {
+          "examples": 353,
+          "class_counts": [
+            353,
+            0
+          ],
+          "subtype_counts": {
+            "N": 353
+          }
+        },
+        "test": {
+          "examples": 1727,
+          "class_counts": [
+            1725,
+            2
+          ],
+          "subtype_counts": {
+            "N": 1725,
+            "A": 2
+          }
+        }
+      }
+    },
+    {
+      "record": 105,
+      "partitions": {
+        "selection_train": {
+          "examples": 332,
+          "class_counts": [
+            321,
+            11
+          ],
+          "subtype_counts": {
+            "N": 321,
+            "V": 11
+          }
+        },
+        "selection_validation": {
+          "examples": 81,
+          "class_counts": [
+            80,
+            1
+          ],
+          "subtype_counts": {
+            "N": 80,
+            "V": 1
+          }
+        },
+        "adaptation": {
+          "examples": 415,
+          "class_counts": [
+            403,
+            12
+          ],
+          "subtype_counts": {
+            "N": 403,
+            "V": 12
+          }
+        },
+        "test": {
+          "examples": 2153,
+          "class_counts": [
+            2120,
+            33
+          ],
+          "subtype_counts": {
+            "N": 2120,
+            "V": 28,
+            "Q": 5
+          }
+        }
+      }
+    },
+    {
+      "record": 111,
+      "partitions": {
+        "selection_train": {
+          "examples": 276,
+          "class_counts": [
+            0,
+            276
+          ],
+          "subtype_counts": {
+            "L": 276
+          }
+        },
+        "selection_validation": {
+          "examples": 68,
+          "class_counts": [
+            0,
+            68
+          ],
+          "subtype_counts": {
+            "L": 68
+          }
+        },
+        "adaptation": {
+          "examples": 346,
+          "class_counts": [
+            0,
+            346
+          ],
+          "subtype_counts": {
+            "L": 346
+          }
+        },
+        "test": {
+          "examples": 1774,
+          "class_counts": [
+            0,
+            1774
+          ],
+          "subtype_counts": {
+            "L": 1773,
+            "V": 1
+          }
+        }
+      }
+    },
+    {
+      "record": 113,
+      "partitions": {
+        "selection_train": {
+          "examples": 230,
+          "class_counts": [
+            229,
+            1
+          ],
+          "subtype_counts": {
+            "N": 229,
+            "a": 1
+          }
+        },
+        "selection_validation": {
+          "examples": 55,
+          "class_counts": [
+            55,
+            0
+          ],
+          "subtype_counts": {
+            "N": 55
+          }
+        },
+        "adaptation": {
+          "examples": 287,
+          "class_counts": [
+            286,
+            1
+          ],
+          "subtype_counts": {
+            "N": 286,
+            "a": 1
+          }
+        },
+        "test": {
+          "examples": 1504,
+          "class_counts": [
+            1499,
+            5
+          ],
+          "subtype_counts": {
+            "N": 1499,
+            "a": 5
+          }
+        }
+      }
+    },
+    {
+      "record": 117,
+      "partitions": {
+        "selection_train": {
+          "examples": 199,
+          "class_counts": [
+            199,
+            0
+          ],
+          "subtype_counts": {
+            "N": 199
+          }
+        },
+        "selection_validation": {
+          "examples": 48,
+          "class_counts": [
+            48,
+            0
+          ],
+          "subtype_counts": {
+            "N": 48
+          }
+        },
+        "adaptation": {
+          "examples": 249,
+          "class_counts": [
+            249,
+            0
+          ],
+          "subtype_counts": {
+            "N": 249
+          }
+        },
+        "test": {
+          "examples": 1282,
+          "class_counts": [
+            1281,
+            1
+          ],
+          "subtype_counts": {
+            "N": 1281,
+            "A": 1
+          }
+        }
+      }
+    },
+    {
+      "record": 121,
+      "partitions": {
+        "selection_train": {
+          "examples": 241,
+          "class_counts": [
+            241,
+            0
+          ],
+          "subtype_counts": {
+            "N": 241
+          }
+        },
+        "selection_validation": {
+          "examples": 58,
+          "class_counts": [
+            58,
+            0
+          ],
+          "subtype_counts": {
+            "N": 58
+          }
+        },
+        "adaptation": {
+          "examples": 301,
+          "class_counts": [
+            301,
+            0
+          ],
+          "subtype_counts": {
+            "N": 301
+          }
+        },
+        "test": {
+          "examples": 1558,
+          "class_counts": [
+            1556,
+            2
+          ],
+          "subtype_counts": {
+            "N": 1556,
+            "A": 1,
+            "V": 1
+          }
+        }
+      }
+    },
+    {
+      "record": 123,
+      "partitions": {
+        "selection_train": {
+          "examples": 197,
+          "class_counts": [
+            197,
+            0
+          ],
+          "subtype_counts": {
+            "N": 197
+          }
+        },
+        "selection_validation": {
+          "examples": 48,
+          "class_counts": [
+            48,
+            0
+          ],
+          "subtype_counts": {
+            "N": 48
+          }
+        },
+        "adaptation": {
+          "examples": 247,
+          "class_counts": [
+            247,
+            0
+          ],
+          "subtype_counts": {
+            "N": 247
+          }
+        },
+        "test": {
+          "examples": 1267,
+          "class_counts": [
+            1264,
+            3
+          ],
+          "subtype_counts": {
+            "N": 1264,
+            "V": 3
+          }
+        }
+      }
+    },
+    {
+      "record": 124,
+      "partitions": {
+        "selection_train": {
+          "examples": 196,
+          "class_counts": [
+            0,
+            196
+          ],
+          "subtype_counts": {
+            "R": 196
+          }
+        },
+        "selection_validation": {
+          "examples": 52,
+          "class_counts": [
+            0,
+            52
+          ],
+          "subtype_counts": {
+            "R": 39,
+            "J": 13
+          }
+        },
+        "adaptation": {
+          "examples": 250,
+          "class_counts": [
+            0,
+            250
+          ],
+          "subtype_counts": {
+            "R": 237,
+            "J": 13
+          }
+        },
+        "test": {
+          "examples": 1365,
+          "class_counts": [
+            0,
+            1365
+          ],
+          "subtype_counts": {
+            "J": 15,
+            "V": 46,
+            "F": 5,
+            "R": 1292,
+            "A": 2,
+            "j": 5
+          }
+        }
+      }
+    },
+    {
+      "record": 200,
+      "partitions": {
+        "selection_train": {
+          "examples": 337,
+          "class_counts": [
+            227,
+            110
+          ],
+          "subtype_counts": {
+            "N": 227,
+            "V": 108,
+            "A": 2
+          }
+        },
+        "selection_validation": {
+          "examples": 92,
+          "class_counts": [
+            75,
+            17
+          ],
+          "subtype_counts": {
+            "N": 75,
+            "V": 17
+          }
+        },
+        "adaptation": {
+          "examples": 431,
+          "class_counts": [
+            304,
+            127
+          ],
+          "subtype_counts": {
+            "N": 304,
+            "V": 125,
+            "A": 2
+          }
+        },
+        "test": {
+          "examples": 2166,
+          "class_counts": [
+            1436,
+            730
+          ],
+          "subtype_counts": {
+            "N": 1436,
+            "V": 700,
+            "A": 28,
+            "F": 2
+          }
+        }
+      }
+    },
+    {
+      "record": 202,
+      "partitions": {
+        "selection_train": {
+          "examples": 210,
+          "class_counts": [
+            208,
+            2
+          ],
+          "subtype_counts": {
+            "N": 208,
+            "V": 2
+          }
+        },
+        "selection_validation": {
+          "examples": 51,
+          "class_counts": [
+            49,
+            2
+          ],
+          "subtype_counts": {
+            "N": 49,
+            "V": 2
+          }
+        },
+        "adaptation": {
+          "examples": 263,
+          "class_counts": [
+            259,
+            4
+          ],
+          "subtype_counts": {
+            "N": 259,
+            "V": 4
+          }
+        },
+        "test": {
+          "examples": 1869,
+          "class_counts": [
+            1798,
+            71
+          ],
+          "subtype_counts": {
+            "N": 1798,
+            "V": 15,
+            "A": 36,
+            "a": 19,
+            "F": 1
+          }
+        }
+      }
+    },
+    {
+      "record": 210,
+      "partitions": {
+        "selection_train": {
+          "examples": 356,
+          "class_counts": [
+            329,
+            27
+          ],
+          "subtype_counts": {
+            "N": 329,
+            "V": 25,
+            "F": 1,
+            "a": 1
+          }
+        },
+        "selection_validation": {
+          "examples": 86,
+          "class_counts": [
+            80,
+            6
+          ],
+          "subtype_counts": {
+            "V": 5,
+            "N": 80,
+            "a": 1
+          }
+        },
+        "adaptation": {
+          "examples": 444,
+          "class_counts": [
+            411,
+            33
+          ],
+          "subtype_counts": {
+            "N": 411,
+            "V": 30,
+            "F": 1,
+            "a": 2
+          }
+        },
+        "test": {
+          "examples": 2202,
+          "class_counts": [
+            2008,
+            194
+          ],
+          "subtype_counts": {
+            "V": 164,
+            "N": 2008,
+            "a": 20,
+            "F": 9,
+            "E": 1
+          }
+        }
+      }
+    },
+    {
+      "record": 212,
+      "partitions": {
+        "selection_train": {
+          "examples": 367,
+          "class_counts": [
+            129,
+            238
+          ],
+          "subtype_counts": {
+            "R": 238,
+            "N": 129
+          }
+        },
+        "selection_validation": {
+          "examples": 92,
+          "class_counts": [
+            0,
+            92
+          ],
+          "subtype_counts": {
+            "R": 92
+          }
+        },
+        "adaptation": {
+          "examples": 461,
+          "class_counts": [
+            129,
+            332
+          ],
+          "subtype_counts": {
+            "R": 332,
+            "N": 129
+          }
+        },
+        "test": {
+          "examples": 2283,
+          "class_counts": [
+            793,
+            1490
+          ],
+          "subtype_counts": {
+            "R": 1490,
+            "N": 793
+          }
+        }
+      }
+    },
+    {
+      "record": 213,
+      "partitions": {
+        "selection_train": {
+          "examples": 439,
+          "class_counts": [
+            343,
+            96
+          ],
+          "subtype_counts": {
+            "N": 343,
+            "F": 80,
+            "A": 1,
+            "V": 15
+          }
+        },
+        "selection_validation": {
+          "examples": 108,
+          "class_counts": [
+            85,
+            23
+          ],
+          "subtype_counts": {
+            "N": 85,
+            "F": 13,
+            "V": 10
+          }
+        },
+        "adaptation": {
+          "examples": 549,
+          "class_counts": [
+            430,
+            119
+          ],
+          "subtype_counts": {
+            "N": 430,
+            "F": 93,
+            "A": 1,
+            "V": 25
+          }
+        },
+        "test": {
+          "examples": 2698,
+          "class_counts": [
+            2208,
+            490
+          ],
+          "subtype_counts": {
+            "N": 2208,
+            "V": 195,
+            "F": 268,
+            "A": 24,
+            "a": 3
+          }
+        }
+      }
+    },
+    {
+      "record": 214,
+      "partitions": {
+        "selection_train": {
+          "examples": 306,
+          "class_counts": [
+            0,
+            306
+          ],
+          "subtype_counts": {
+            "L": 274,
+            "V": 32
+          }
+        },
+        "selection_validation": {
+          "examples": 73,
+          "class_counts": [
+            0,
+            73
+          ],
+          "subtype_counts": {
+            "L": 64,
+            "V": 9
+          }
+        },
+        "adaptation": {
+          "examples": 381,
+          "class_counts": [
+            0,
+            381
+          ],
+          "subtype_counts": {
+            "L": 338,
+            "V": 43
+          }
+        },
+        "test": {
+          "examples": 1877,
+          "class_counts": [
+            0,
+            1877
+          ],
+          "subtype_counts": {
+            "L": 1662,
+            "V": 212,
+            "Q": 2,
+            "F": 1
+          }
+        }
+      }
+    },
+    {
+      "record": 219,
+      "partitions": {
+        "selection_train": {
+          "examples": 302,
+          "class_counts": [
+            289,
+            13
+          ],
+          "subtype_counts": {
+            "N": 289,
+            "V": 12,
+            "F": 1
+          }
+        },
+        "selection_validation": {
+          "examples": 75,
+          "class_counts": [
+            74,
+            1
+          ],
+          "subtype_counts": {
+            "N": 74,
+            "V": 1
+          }
+        },
+        "adaptation": {
+          "examples": 379,
+          "class_counts": [
+            365,
+            14
+          ],
+          "subtype_counts": {
+            "N": 365,
+            "V": 13,
+            "F": 1
+          }
+        },
+        "test": {
+          "examples": 1771,
+          "class_counts": [
+            1713,
+            58
+          ],
+          "subtype_counts": {
+            "N": 1713,
+            "A": 7,
+            "V": 51
+          }
+        }
+      }
+    },
+    {
+      "record": 221,
+      "partitions": {
+        "selection_train": {
+          "examples": 319,
+          "class_counts": [
+            258,
+            61
+          ],
+          "subtype_counts": {
+            "N": 258,
+            "V": 61
+          }
+        },
+        "selection_validation": {
+          "examples": 84,
+          "class_counts": [
+            66,
+            18
+          ],
+          "subtype_counts": {
+            "V": 18,
+            "N": 66
+          }
+        },
+        "adaptation": {
+          "examples": 405,
+          "class_counts": [
+            326,
+            79
+          ],
+          "subtype_counts": {
+            "N": 326,
+            "V": 79
+          }
+        },
+        "test": {
+          "examples": 2018,
+          "class_counts": [
+            1702,
+            316
+          ],
+          "subtype_counts": {
+            "N": 1702,
+            "V": 316
+          }
+        }
+      }
+    },
+    {
+      "record": 222,
+      "partitions": {
+        "selection_train": {
+          "examples": 292,
+          "class_counts": [
+            292,
+            0
+          ],
+          "subtype_counts": {
+            "N": 292
+          }
+        },
+        "selection_validation": {
+          "examples": 71,
+          "class_counts": [
+            71,
+            0
+          ],
+          "subtype_counts": {
+            "N": 71
+          }
+        },
+        "adaptation": {
+          "examples": 365,
+          "class_counts": [
+            365,
+            0
+          ],
+          "subtype_counts": {
+            "N": 365
+          }
+        },
+        "test": {
+          "examples": 2114,
+          "class_counts": [
+            1693,
+            421
+          ],
+          "subtype_counts": {
+            "N": 1693,
+            "A": 208,
+            "j": 212,
+            "J": 1
+          }
+        }
+      }
+    },
+    {
+      "record": 228,
+      "partitions": {
+        "selection_train": {
+          "examples": 278,
+          "class_counts": [
+            224,
+            54
+          ],
+          "subtype_counts": {
+            "N": 224,
+            "V": 54
+          }
+        },
+        "selection_validation": {
+          "examples": 68,
+          "class_counts": [
+            62,
+            6
+          ],
+          "subtype_counts": {
+            "N": 62,
+            "V": 6
+          }
+        },
+        "adaptation": {
+          "examples": 348,
+          "class_counts": [
+            288,
+            60
+          ],
+          "subtype_counts": {
+            "N": 288,
+            "V": 60
+          }
+        },
+        "test": {
+          "examples": 1701,
+          "class_counts": [
+            1396,
+            305
+          ],
+          "subtype_counts": {
+            "N": 1396,
+            "V": 302,
+            "A": 3
+          }
+        }
+      }
+    },
+    {
+      "record": 231,
+      "partitions": {
+        "selection_train": {
+          "examples": 228,
+          "class_counts": [
+            12,
+            216
+          ],
+          "subtype_counts": {
+            "R": 213,
+            "N": 12,
+            "A": 1,
+            "V": 2
+          }
+        },
+        "selection_validation": {
+          "examples": 61,
+          "class_counts": [
+            0,
+            61
+          ],
+          "subtype_counts": {
+            "R": 61
+          }
+        },
+        "adaptation": {
+          "examples": 291,
+          "class_counts": [
+            12,
+            279
+          ],
+          "subtype_counts": {
+            "R": 276,
+            "N": 12,
+            "A": 1,
+            "V": 2
+          }
+        },
+        "test": {
+          "examples": 1276,
+          "class_counts": [
+            302,
+            974
+          ],
+          "subtype_counts": {
+            "R": 974,
+            "N": 302
+          }
+        }
+      }
+    },
+    {
+      "record": 232,
+      "partitions": {
+        "selection_train": {
+          "examples": 235,
+          "class_counts": [
+            0,
+            235
+          ],
+          "subtype_counts": {
+            "A": 172,
+            "R": 63
+          }
+        },
+        "selection_validation": {
+          "examples": 56,
+          "class_counts": [
+            0,
+            56
+          ],
+          "subtype_counts": {
+            "R": 15,
+            "A": 41
+          }
+        },
+        "adaptation": {
+          "examples": 293,
+          "class_counts": [
+            0,
+            293
+          ],
+          "subtype_counts": {
+            "A": 214,
+            "R": 79
+          }
+        },
+        "test": {
+          "examples": 1483,
+          "class_counts": [
+            0,
+            1483
+          ],
+          "subtype_counts": {
+            "R": 317,
+            "A": 1165,
+            "j": 1
+          }
+        }
+      }
+    },
+    {
+      "record": 233,
+      "partitions": {
+        "selection_train": {
+          "examples": 414,
+          "class_counts": [
+            291,
+            123
+          ],
+          "subtype_counts": {
+            "N": 291,
+            "V": 117,
+            "A": 3,
+            "F": 3
+          }
+        },
+        "selection_validation": {
+          "examples": 100,
+          "class_counts": [
+            78,
+            22
+          ],
+          "subtype_counts": {
+            "N": 78,
+            "V": 20,
+            "F": 2
+          }
+        },
+        "adaptation": {
+          "examples": 516,
+          "class_counts": [
+            371,
+            145
+          ],
+          "subtype_counts": {
+            "N": 371,
+            "V": 137,
+            "A": 3,
+            "F": 5
+          }
+        },
+        "test": {
+          "examples": 2559,
+          "class_counts": [
+            1857,
+            702
+          ],
+          "subtype_counts": {
+            "N": 1857,
+            "V": 692,
+            "F": 6,
+            "A": 4
+          }
+        }
+      }
+    },
+    {
+      "record": 234,
+      "partitions": {
+        "selection_train": {
+          "examples": 368,
+          "class_counts": [
+            368,
+            0
+          ],
+          "subtype_counts": {
+            "N": 368
+          }
+        },
+        "selection_validation": {
+          "examples": 90,
+          "class_counts": [
+            90,
+            0
+          ],
+          "subtype_counts": {
+            "N": 90
+          }
+        },
+        "adaptation": {
+          "examples": 460,
+          "class_counts": [
+            460,
+            0
+          ],
+          "subtype_counts": {
+            "N": 460
+          }
+        },
+        "test": {
+          "examples": 2289,
+          "class_counts": [
+            2236,
+            53
+          ],
+          "subtype_counts": {
+            "N": 2236,
+            "J": 50,
+            "V": 3
+          }
+        }
+      }
+    }
+  ],
+  "global_data": {
+    "original": {
+      "examples": 50977,
+      "class_counts": [
+        38067,
+        12910
+      ],
+      "j": 16,
+      "J": 32
+    },
+    "swapped": {
+      "examples": 54592,
+      "class_counts": [
+        42825,
+        11767
+      ],
+      "subtype_counts": {
+        "N": 42825,
+        "Q": 8,
+        "A": 1015,
+        "V": 3639,
+        "F": 409,
+        "j": 223,
+        "L": 3947,
+        "J": 54,
+        "R": 2249,
+        "a": 100,
+        "E": 105,
+        "S": 2,
+        "e": 16
+      }
+    }
+  },
+  "global_protocol": "same1400fullbatch512Adam0.001 fixed-budget global fits; reuse native-verified original and alternative globals byte-for-byte; no ten-minute personalized weights reused",
+  "personal_protocol": "first4min selection training; min4\u20135validation;max50epochs macroF1 earliest tie; reload global and refit all first5min,Adam0.0001,batch64,all layers/BN trainable; no weights/undersampling",
+  "test": "remainder after5min; waveform+100msFIRguard and RR endpoints purged; same common20target IDs for both options",
+  "qualifications": [
+    "chosen after seeing prior test results; exploratory,not untouched confirmation",
+    "not paper benchmark split",
+    "23global-training/21test records vs22/22; data size and composition both change",
+    "201/202same-subject exception remains; report excluding202",
+    "patient-specific testing includes supervised adaptation; not unseen-patient inference",
+    "J/jcounts in test change strongly; do not compare subtype scores as if same patients",
+    "user changed local adaptation budget from10min to5min before current study; superseded10min local results not used",
+    "23vs22global records; composition and training size both change"
+  ],
+  "source_sha256": "c676876805f19828242c4edbee8819de00879453cb1dd549897a8f30a0dad7b3",
+  "source_model_hashes": {
+    "original": {
+      "1070": "37a745a8527ee84d57b51d9b491ad1d55e3df723fab6421f1381bada2fd1e619",
+      "1071": "02ab4c95d117166c2131ce96a7b7efad9ffa8991113ceca16b799c91cfd31489",
+      "1072": "a4d93d70b0d79e775793a5990d3f4a3b4ff338f3d17b3c57bc13e67b0a7a0d67"
+    },
+    "swapped": {
+      "1070": "a1c6941988543419b45a37d975927e2e963adfe80aa05cdec6789ec7470e419e",
+      "1071": "be98fc2b0dae091bcd803b6927bf4baef15bf4e3b59465041844bf57ad590f85",
+      "1072": "37e86e739df9cde53e3d0ea68d504271e3a218455569f6eecd33b090e4ef53e8"
+    }
+  }
+}

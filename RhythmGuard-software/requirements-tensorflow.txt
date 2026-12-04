@@ -1,0 +1,7 @@
+-r requirements.txt
+# Optional native CPU inference and training. macOS Intel is not supported by TF 2.20.
+tensorflow-cpu==2.20.0; platform_system != "Darwin"
+tensorflow==2.20.0; platform_system == "Darwin" and platform_machine == "arm64"
+keras==3.12.4
+h5py==3.14.0
+protobuf==5.29.5

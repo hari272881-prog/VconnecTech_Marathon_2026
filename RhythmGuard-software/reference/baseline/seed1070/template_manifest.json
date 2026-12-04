@@ -1,0 +1,61 @@
+{
+  "scope": "this arm/seed selected DS1 examples only",
+  "no_discarded_N_used": true,
+  "templates": [
+    {
+      "subtype": "N",
+      "count": 38067,
+      "method": "selected DS1 training subtype mean"
+    },
+    {
+      "subtype": "L",
+      "count": 3947,
+      "method": "selected DS1 training subtype mean"
+    },
+    {
+      "subtype": "R",
+      "count": 3778,
+      "method": "selected DS1 training subtype mean"
+    },
+    {
+      "subtype": "e",
+      "count": 16,
+      "method": "selected DS1 training subtype mean"
+    },
+    {
+      "subtype": "j",
+      "count": 16,
+      "method": "selected DS1 training subtype mean"
+    },
+    {
+      "subtype": "A",
+      "count": 809,
+      "method": "selected DS1 training subtype mean"
+    },
+    {
+      "subtype": "S",
+      "count": 2,
+      "method": "selected DS1 training subtype mean"
+    },
+    {
+      "subtype": "J",
+      "count": 32,
+      "method": "selected DS1 training subtype mean"
+    },
+    {
+      "subtype": "a",
+      "count": 100,
+      "method": "selected DS1 training subtype mean"
+    },
+    {
+      "subtype": "E",
+      "count": 105,
+      "method": "selected DS1 training subtype mean"
+    },
+    {
+      "subtype": "V",
+      "count": 3683,
+      "method": "selected DS1 training subtype mean"
+    }
+  ]
+}

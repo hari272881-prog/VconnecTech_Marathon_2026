@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "configuration_id": "binary_original_fullDS1_5min_v1",
+  "classes": [
+    "N",
+    "non-N"
+  ],
+  "label_rule": "Literal N -> 0; all other retained beat symbols -> 1. Q is unclassifiable, not confirmed clinical abnormality.",
+  "seeds": [
+    1070,
+    1071,
+    1072
+  ],
+  "DS1": [
+    101,
+    106,
+    108,
+    109,
+    112,
+    114,
+    115,
+    116,
+    118,
+    119,
+    122,
+    124,
+    201,
+    203,
+    205,
+    207,
+    208,
+    209,
+    215,
+    220,
+    223,
+    230
+  ],
+  "DS2": [
+    100,
+    103,
+    105,
+    111,
+    113,
+    117,
+    121,
+    123,
+    200,
+    202,
+    210,
+    212,
+    213,
+    214,
+    219,
+    221,
+    222,
+    228,
+    231,
+    232,
+    233,
+    234
+  ],
+  "global_updates": 1400,
+  "global_batch_size": 512,
+  "global_learning_rate": 0.001,
+  "selection_train_seconds": 240,
+  "adaptation_seconds": 300,
+  "max_local_epochs": 50,
+  "local_batch_size": 64,
+  "local_learning_rate": 0.0001,
+  "FIR_guard_seconds": 0.1,
+  "sample_rate_original": 360,
+  "sample_rate_model": 128,
+  "local_RR_beats": 80,
+  "global_RR_beats": 400,
+  "expected_DS1_counts": [
+    38067,
+    12910
+  ],
+  "expected_test_counts": [
+    30457,
+    11014
+  ],
+  "qualifications": [
+    "supervised patient-specific adaptation",
+    "prior DS2 exposure; exploratory evaluation",
+    "DS1 201 and DS2 202 are the same subject",
+    "annotation-based R peaks; post-RR requires the next beat",
+    "poor J/j detection",
+    "float32 software; no FPGA, fixed-point or ternary performance claim"
+  ]
+}

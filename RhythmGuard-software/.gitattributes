@@ -1,0 +1,14 @@
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+*.txt text eol=lf
+*.keras binary
+*.npz binary
+.gitattributes text eol=lf
+.gitignore text eol=lf
+reference/** -text
+archive/legacy_work/** -text
+configs/** -text
+examples/** -text
+example_outputs/** -text

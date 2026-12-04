@@ -1,0 +1,53 @@
+[
+  {
+    "seed": 1070,
+    "labels": [
+      "N",
+      "non-N"
+    ],
+    "true_rows_predicted_columns": [
+      [
+        30242,
+        215
+      ],
+      [
+        1020,
+        9994
+      ]
+    ]
+  },
+  {
+    "seed": 1071,
+    "labels": [
+      "N",
+      "non-N"
+    ],
+    "true_rows_predicted_columns": [
+      [
+        30068,
+        389
+      ],
+      [
+        910,
+        10104
+      ]
+    ]
+  },
+  {
+    "seed": 1072,
+    "labels": [
+      "N",
+      "non-N"
+    ],
+    "true_rows_predicted_columns": [
+      [
+        29812,
+        645
+      ],
+      [
+        924,
+        10090
+      ]
+    ]
+  }
+]

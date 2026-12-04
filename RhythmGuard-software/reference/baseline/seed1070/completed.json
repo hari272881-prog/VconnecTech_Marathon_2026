@@ -1,0 +1,8 @@
+{
+  "option": "original",
+  "seed": 1070,
+  "personal_models": 22,
+  "global_sha256": "37a745a8527ee84d57b51d9b491ad1d55e3df723fab6421f1381bada2fd1e619",
+  "adaptation_seconds": 300,
+  "test_selection_used": false
+}

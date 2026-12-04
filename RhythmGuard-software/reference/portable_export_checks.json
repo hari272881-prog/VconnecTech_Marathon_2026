@@ -1,0 +1,559 @@
+{
+  "native_framework": "tensorflow-cpu 2.20.0 / Keras 3.12.4",
+  "test_scope": "All 69 saved binary models, eight fixed synthetic inputs each. Not raw ECG cohort rerun.",
+  "models_checked": 69,
+  "checks": [
+    {
+      "model": "reference/baseline/seed1070/global_DS1.keras",
+      "source_sha256": "37a745a8527ee84d57b51d9b491ad1d55e3df723fab6421f1381bada2fd1e619",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 7.853326777773617e-08,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1070/patients/record100/personalized.keras",
+      "source_sha256": "d2df8535f8f7b27dd9959bc69d237aaf4fe9d0cc458998ef3ad41cdfb12337ca",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 8.27528473523742e-08,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1070/patients/record103/personalized.keras",
+      "source_sha256": "1a0af68d97d117c5b417629ffc11a3d8b404e437aed630380754630cbd5a4020",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.111022673860873e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1070/patients/record105/personalized.keras",
+      "source_sha256": "9fa4c287ba09f5b1ba671b3a1abad375708253070415f62b5710353a79a04fd4",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 7.980451111055942e-08,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1070/patients/record111/personalized.keras",
+      "source_sha256": "352dd14abfe7507328cfcf2222cd97c32ac8a8baa2bc5f895f440a506966b786",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.5321289770220403e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1070/patients/record113/personalized.keras",
+      "source_sha256": "4387d788dbcf8d5d7916df0e1f8b36b69b80d3e4025bed7bad486c83a25125e0",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 9.993900607074835e-08,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1070/patients/record117/personalized.keras",
+      "source_sha256": "2db57f9332d3b9c9560db919674ca8a94a468f711993534930e94bcce96f2a06",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 9.453704130635288e-08,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1070/patients/record121/personalized.keras",
+      "source_sha256": "30219d9e2847b4555033fa94f23f873f5595da72d3b0b5758d96d10df0afdc51",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 7.253515776906028e-08,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1070/patients/record123/personalized.keras",
+      "source_sha256": "1c32f793a1b9c017c72d08a9c97e4cd79d56403a556db6aea6dc5e86e7d68202",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 9.82396406445929e-08,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1070/patients/record200/personalized.keras",
+      "source_sha256": "19bf0f22224b1482e017deebdda384daa8f02d4ea3e4d7ff4c1bd55be380ade0",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 8.463238784783833e-08,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1070/patients/record202/personalized.keras",
+      "source_sha256": "b3cc0ec0446496be815284ef3d86c55293b6d7dff8f7a05656a64ed6183cb6f2",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.605503531232344e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1070/patients/record210/personalized.keras",
+      "source_sha256": "fbbf92b2cef64a0730aceec6551349bf708dbd6528b95a00809d88a91dc9567f",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.0791089344319715e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1070/patients/record212/personalized.keras",
+      "source_sha256": "241f32d8cf802325f98655c10eb5bc4628cb80ec457eb173cb13298dad1ed53d",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.1998443516514357e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1070/patients/record213/personalized.keras",
+      "source_sha256": "ce45bc28f0846ef7d5a2036b5caa9b2155be9d77e584e63d8abb00dc785c81cb",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.2080085898258375e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1070/patients/record214/personalized.keras",
+      "source_sha256": "9a61c53749d7b220daa251c8791c0d4145d6fa0f9d1cc4486ceec368e05ac2e9",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 9.202399875452016e-08,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1070/patients/record219/personalized.keras",
+      "source_sha256": "102cf6ace711536f217144b94054813eb77a95038645e1900637dc66ac80398a",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 6.751422054751544e-08,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1070/patients/record221/personalized.keras",
+      "source_sha256": "53747450ac2ff408eb1665dd10de376a731f4c7e5be0c24e498bdcb6474dcea1",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.2869944288063095e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1070/patients/record222/personalized.keras",
+      "source_sha256": "8ce858a503289b7aa36b20e322aab77d625e77ff5865a3cf641b63b749044293",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.916444839489273e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1070/patients/record228/personalized.keras",
+      "source_sha256": "e47677076889678f35bc0ef797d6cede2c309b53d2851887cd28453d6a2fd84c",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 8.577142984744768e-08,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1070/patients/record231/personalized.keras",
+      "source_sha256": "0181274a7f96c8782ad20febc40d1c9209f16d2484ef1ca053f58943db0b2058",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.5404279679609445e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1070/patients/record232/personalized.keras",
+      "source_sha256": "ed7d512221ecc01681d09546453e9d9857092524818496a4fb520ba66cdab9a3",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.1318746623301124e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1070/patients/record233/personalized.keras",
+      "source_sha256": "b9b91f45a7f5defa0fb62979701800597a411dc90104c9bf84735b8683426806",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 9.457630312237342e-08,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1070/patients/record234/personalized.keras",
+      "source_sha256": "56dc15a6fa632199b3230202aba980b252e6bc6feec2040a5a94462806e4c10f",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.1281070821933525e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1071/global_DS1.keras",
+      "source_sha256": "02ab4c95d117166c2131ce96a7b7efad9ffa8991113ceca16b799c91cfd31489",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.0380891080075116e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1071/patients/record100/personalized.keras",
+      "source_sha256": "36c6d103b57cfc2d17613fe3ba17e7fbb6f7c2a33c454310d23b94710e244ffe",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 7.635764809332812e-08,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1071/patients/record103/personalized.keras",
+      "source_sha256": "9b4bddf7c590c3cf60dfffd4410ad3a2466f2a39d268debbeb2ca2c5d2f7848c",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.158859431749093e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1071/patients/record105/personalized.keras",
+      "source_sha256": "7fe77c3837cc80f765629de0199b6892b61065dd32306b4535146d289ed611bb",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.2396075010912e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1071/patients/record111/personalized.keras",
+      "source_sha256": "9a1b911af91799ba1c167b54cc1667ccc9d73c0ddf797dfc6e35815409e53ffc",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.8970366577608644e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1071/patients/record113/personalized.keras",
+      "source_sha256": "05a440df865cbd219e4a076d8b76d90b6cb75007437333e7591ff3a87c3a7d21",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.2574705410273168e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1071/patients/record117/personalized.keras",
+      "source_sha256": "c7f818d2af42de712f2092e928bfab679a851a47ea609d3235573cf85385e862",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 9.315612459204203e-08,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1071/patients/record121/personalized.keras",
+      "source_sha256": "7da427143dc23614004a406414cfa4ad46c2c0a5d13f86e6b89bae1466542700",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.1354138662600377e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1071/patients/record123/personalized.keras",
+      "source_sha256": "31e4daed527dd5d8eb335d0b376b95445c7f244dddf36b9e77b646303a074248",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 6.753932291214682e-08,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1071/patients/record200/personalized.keras",
+      "source_sha256": "491d8ffbfe975327004a3906d3a16de9160a72c80db5df9ff9abef71260bb10a",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 6.817554532023706e-08,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1071/patients/record202/personalized.keras",
+      "source_sha256": "8041e0b5ffa33b274f381193852305acdcbe730a6e654daf7cd6eb8b2d774001",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.0023638252754097e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1071/patients/record210/personalized.keras",
+      "source_sha256": "54ec91749993fc49daef05c69adb3f6278512cfcd656e74d6444f85b199562b5",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 6.017699272220511e-08,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1071/patients/record212/personalized.keras",
+      "source_sha256": "d0370243b31d134b875865d3a0f53122297b97cb5a1bea2177956aff5eaad01a",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.203069475153029e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1071/patients/record213/personalized.keras",
+      "source_sha256": "d25be0bf941cbe8e8817dd83743f0bef0a4f9629f8dbf0a1c7941ce9a068a202",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.0254364335438027e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1071/patients/record214/personalized.keras",
+      "source_sha256": "692f59ae98e4af5781cbb2a3cafa095e21b107fa000a79fa7a4208e11de1ecc9",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.354747742876583e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1071/patients/record219/personalized.keras",
+      "source_sha256": "f8cee041ae2bc1facb222fd6419eb0ef39075dd27d68504524a2f70bbf563a33",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.1207653360933989e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1071/patients/record221/personalized.keras",
+      "source_sha256": "22c25226d87472c598ef57961c7f087ee75c12dce268b80407b84a41cf0e6103",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.2562357409873215e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1071/patients/record222/personalized.keras",
+      "source_sha256": "e3ca3d094349f765e51f6ffbaa07d2685ff8a2da23482a4533842764b7610311",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.2592456588578216e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1071/patients/record228/personalized.keras",
+      "source_sha256": "386c94ab2c52cde03466937dba68806bb13af651123bd1708b045dca9c1e0d53",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.0428723040689647e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1071/patients/record231/personalized.keras",
+      "source_sha256": "7f7924b9d4bffa3b2f4acf3a122781eca44e383a9829c010b5bec43e79ca053c",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 7.917968347648241e-08,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1071/patients/record232/personalized.keras",
+      "source_sha256": "a8412b86ba1886524e16b4c5c74f2fa915024053ae1fee87a71212e261111b7d",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.289482147726062e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1071/patients/record233/personalized.keras",
+      "source_sha256": "9378267f77af4d20f1e37a33d201e38031f701f445be8a696f79033200552ba6",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 7.13586238154651e-08,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1071/patients/record234/personalized.keras",
+      "source_sha256": "e489a5ee399b5ec449fef4c31a4938745b06c7a4012a59d68544585b4d443185",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.2082645894917476e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1072/global_DS1.keras",
+      "source_sha256": "a4d93d70b0d79e775793a5990d3f4a3b4ff338f3d17b3c57bc13e67b0a7a0d67",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 8.12826690399504e-08,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1072/patients/record100/personalized.keras",
+      "source_sha256": "0352a915a656b7260d32cdbb7ee602bde8be64b7a3b01953bf69d9e4d6a2ed1e",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.0620529189431238e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1072/patients/record103/personalized.keras",
+      "source_sha256": "c7df16b23027b8591ea301c84fe8b730c535eafccc618a98360c53e6eba1ddac",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.5866198982417146e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1072/patients/record105/personalized.keras",
+      "source_sha256": "044b1cd56718de6f29502027d9f0a3cab97a994f899b75bbf3ed8738757c3bc8",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 8.093218006877123e-08,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1072/patients/record111/personalized.keras",
+      "source_sha256": "60931c845423d6856e40325df8ddfdb014f8f2009d131272b16abed8214e0d0f",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.0286883223020737e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1072/patients/record113/personalized.keras",
+      "source_sha256": "44234de7ed22205ff054e4645eaa76849a30f9817268554496a42c8c310b4dff",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 9.291710856285107e-08,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1072/patients/record117/personalized.keras",
+      "source_sha256": "3de533661f539f9b9fbc960ae375559b01130b934981f220b9450aa4575bf0bf",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 7.393309792158576e-08,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1072/patients/record121/personalized.keras",
+      "source_sha256": "b575a0b76ba2d59f7fe51f688e6ebeaf4ed3d2ff924bf9a4430b39ba731a90f8",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 4.671359321584134e-08,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1072/patients/record123/personalized.keras",
+      "source_sha256": "f431e1e686f05a990980a82de02387b3d6ea20bbbb6df2118e8eec0b5593416f",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 8.095590309231682e-08,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1072/patients/record200/personalized.keras",
+      "source_sha256": "a7fbb916ed2b56b6fe232db597e8b0830dc7ec531ca6841f2866a7abf800f820",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.5820184046111407e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1072/patients/record202/personalized.keras",
+      "source_sha256": "fe05344a59fcafae78c8392e5df97e9f538efdf0520bf850ee37d0fd41a45dce",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.4272902393308584e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1072/patients/record210/personalized.keras",
+      "source_sha256": "55ce710b1c51302b8fbecc82c33519be0165a41d858e38c54601a0a5d42dab66",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.3135826212873347e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1072/patients/record212/personalized.keras",
+      "source_sha256": "91487d27272a4ba37eaabd9a2630c9e845fa36198d7c0acdd1b541d4f6f926d7",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.7466653945419353e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1072/patients/record213/personalized.keras",
+      "source_sha256": "081fb1b131762fa5e9e8058235aefdc9c91d63a1fa6b949abcad397ee43d085a",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 2.6179425527406153e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1072/patients/record214/personalized.keras",
+      "source_sha256": "aecfb1cb5ed75850b1f27ca2485f7cee14098dc2078162b9f051d6934ce66fcf",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.0102445296977791e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1072/patients/record219/personalized.keras",
+      "source_sha256": "ddf49d263b0b3e5646f51e86c8a56db6f7152d63d7e7ba254a43875df96c6b80",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.3250692620925264e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1072/patients/record221/personalized.keras",
+      "source_sha256": "102cff703064d5d35978fd0a3d35e3012469d98316c1a5d33ec38f8c4cddefdf",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 2.1707823283367844e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1072/patients/record222/personalized.keras",
+      "source_sha256": "ab4d8cbb44aa061df8a7c54794a2dca52be5b5e5a557c569e8c0341fc622032a",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.0131845618044366e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1072/patients/record228/personalized.keras",
+      "source_sha256": "c4268326500176cb1a346749fd5362289b52459f05469d6182d0ea0ea20db6f8",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.1719904058349329e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1072/patients/record231/personalized.keras",
+      "source_sha256": "3f64f48ab50cdbb2a6f9c9e3915b63b3aa512ef835cd135378448580345fb3e3",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 7.996394080223013e-08,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1072/patients/record232/personalized.keras",
+      "source_sha256": "4c4716fd93376105b4048373b7897cfa34bf85a604e0f202fefe644fa53e8f02",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 2.6777050693427285e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1072/patients/record233/personalized.keras",
+      "source_sha256": "56c5a4c95204a9e11cc87d9303524cd0c9b64278455ac324d0b71b4e9a855932",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 1.337806629919669e-07,
+      "predicted_classes_match": true
+    },
+    {
+      "model": "reference/baseline/seed1072/patients/record234/personalized.keras",
+      "source_sha256": "08a405abedf3e42a6bb30c871ba90eb8c961a5429cd0ae3aca7a266028794429",
+      "state_values": 1223,
+      "synthetic_examples": 8,
+      "max_absolute_score_difference": 9.174846482551402e-08,
+      "predicted_classes_match": true
+    }
+  ]
+}

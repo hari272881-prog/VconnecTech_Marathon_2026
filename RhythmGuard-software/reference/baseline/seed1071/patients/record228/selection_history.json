@@ -1,0 +1,1752 @@
+[
+  {
+    "epoch": 1,
+    "training_loss": 0.08382142713065628,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 97.05882352941177,
+      "balanced_accuracy_percent": 98.38709677419355,
+      "macro_f1_percent": 92.0374707259953,
+      "MCC": 0.8519427513705973,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          60,
+          2
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 96.7741935483871,
+          "f1_percent": 98.36065573770492
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 75.0,
+          "recall_percent": 100.0,
+          "f1_percent": 85.71428571428571
+        }
+      }
+    }
+  },
+  {
+    "epoch": 2,
+    "training_loss": 0.07639392650277495,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 98.52941176470588,
+      "balanced_accuracy_percent": 99.19354838709677,
+      "macro_f1_percent": 95.74734208880551,
+      "MCC": 0.9183234573668639,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          61,
+          1
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 98.38709677419355,
+          "f1_percent": 99.1869918699187
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 85.71428571428571,
+          "recall_percent": 100.0,
+          "f1_percent": 92.3076923076923
+        }
+      }
+    }
+  },
+  {
+    "epoch": 3,
+    "training_loss": 0.07039240913854229,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 98.52941176470588,
+      "balanced_accuracy_percent": 99.19354838709677,
+      "macro_f1_percent": 95.74734208880551,
+      "MCC": 0.9183234573668639,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          61,
+          1
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 98.38709677419355,
+          "f1_percent": 99.1869918699187
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 85.71428571428571,
+          "recall_percent": 100.0,
+          "f1_percent": 92.3076923076923
+        }
+      }
+    }
+  },
+  {
+    "epoch": 4,
+    "training_loss": 0.06730656356637855,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 98.52941176470588,
+      "balanced_accuracy_percent": 99.19354838709677,
+      "macro_f1_percent": 95.74734208880551,
+      "MCC": 0.9183234573668639,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          61,
+          1
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 98.38709677419355,
+          "f1_percent": 99.1869918699187
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 85.71428571428571,
+          "recall_percent": 100.0,
+          "f1_percent": 92.3076923076923
+        }
+      }
+    }
+  },
+  {
+    "epoch": 5,
+    "training_loss": 0.06162916976127693,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 98.52941176470588,
+      "balanced_accuracy_percent": 99.19354838709677,
+      "macro_f1_percent": 95.74734208880551,
+      "MCC": 0.9183234573668639,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          61,
+          1
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 98.38709677419355,
+          "f1_percent": 99.1869918699187
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 85.71428571428571,
+          "recall_percent": 100.0,
+          "f1_percent": 92.3076923076923
+        }
+      }
+    }
+  },
+  {
+    "epoch": 6,
+    "training_loss": 0.05628794286962893,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 98.52941176470588,
+      "balanced_accuracy_percent": 99.19354838709677,
+      "macro_f1_percent": 95.74734208880551,
+      "MCC": 0.9183234573668639,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          61,
+          1
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 98.38709677419355,
+          "f1_percent": 99.1869918699187
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 85.71428571428571,
+          "recall_percent": 100.0,
+          "f1_percent": 92.3076923076923
+        }
+      }
+    }
+  },
+  {
+    "epoch": 7,
+    "training_loss": 0.05369214142719619,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 98.52941176470588,
+      "balanced_accuracy_percent": 99.19354838709677,
+      "macro_f1_percent": 95.74734208880551,
+      "MCC": 0.9183234573668639,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          61,
+          1
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 98.38709677419355,
+          "f1_percent": 99.1869918699187
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 85.71428571428571,
+          "recall_percent": 100.0,
+          "f1_percent": 92.3076923076923
+        }
+      }
+    }
+  },
+  {
+    "epoch": 8,
+    "training_loss": 0.05088281920916742,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 9,
+    "training_loss": 0.048767803491448325,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 10,
+    "training_loss": 0.04535671969433483,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 11,
+    "training_loss": 0.045146630018306294,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 12,
+    "training_loss": 0.044214660422407466,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 13,
+    "training_loss": 0.0408921687321054,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 14,
+    "training_loss": 0.039540315790624496,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 15,
+    "training_loss": 0.03850081020282756,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 16,
+    "training_loss": 0.03796133271706619,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 17,
+    "training_loss": 0.036321636691367884,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 18,
+    "training_loss": 0.035444644822491156,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 19,
+    "training_loss": 0.03451229042286495,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 20,
+    "training_loss": 0.033616766212977094,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 21,
+    "training_loss": 0.03324020131350421,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 22,
+    "training_loss": 0.03153102143446533,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 23,
+    "training_loss": 0.030958255069504538,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 24,
+    "training_loss": 0.03189243202050813,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 25,
+    "training_loss": 0.030275528835092515,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 26,
+    "training_loss": 0.029662526232733143,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 27,
+    "training_loss": 0.030126338382419064,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 28,
+    "training_loss": 0.028562332898807184,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 29,
+    "training_loss": 0.028646258945516544,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 30,
+    "training_loss": 0.028802763355775272,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 31,
+    "training_loss": 0.028388069011271,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 32,
+    "training_loss": 0.02730605129500945,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 33,
+    "training_loss": 0.026890848428278945,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 34,
+    "training_loss": 0.02716329354766033,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 35,
+    "training_loss": 0.025173156421711976,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 36,
+    "training_loss": 0.02467215278273006,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 37,
+    "training_loss": 0.024988380267465714,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 38,
+    "training_loss": 0.02445572991218927,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 39,
+    "training_loss": 0.024116893030917474,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 40,
+    "training_loss": 0.023456347814808005,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 41,
+    "training_loss": 0.023866993676629856,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 42,
+    "training_loss": 0.023048569602395992,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 43,
+    "training_loss": 0.02275677580091593,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 44,
+    "training_loss": 0.021977302249815825,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 45,
+    "training_loss": 0.021991955236994105,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 46,
+    "training_loss": 0.02196704616381539,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 47,
+    "training_loss": 0.0207006390668827,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 48,
+    "training_loss": 0.02067141734036825,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 49,
+    "training_loss": 0.020735501552925265,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  },
+  {
+    "epoch": 50,
+    "training_loss": 0.02126928403129359,
+    "validation": {
+      "examples": 68,
+      "accuracy_percent": 100.0,
+      "balanced_accuracy_percent": 100.0,
+      "macro_f1_percent": 100.0,
+      "MCC": 1.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          62,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 62,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        },
+        "non_N": {
+          "support": 6,
+          "precision_percent": 100.0,
+          "recall_percent": 100.0,
+          "f1_percent": 100.0
+        }
+      }
+    }
+  }
+]

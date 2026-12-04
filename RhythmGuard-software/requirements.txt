@@ -1,0 +1,6 @@
+# Portable verification, NumPy inference, preprocessing and reports.
+# Supported Python versions for these pins: 3.10, 3.11, 3.12.
+numpy==2.0.1
+scipy==1.15.3
+scikit-learn==1.7.2
+matplotlib==3.10.9

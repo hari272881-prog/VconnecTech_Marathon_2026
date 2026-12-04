@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "demo",
+  "created_utc": "2026-12-04T01:45:00.206482+00:00",
+  "environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "packages": {
+      "numpy": "2.0.1",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.7.2",
+      "matplotlib": "3.10.9",
+      "tensorflow-cpu": "2.20.0",
+      "keras": "3.12.4"
+    }
+  },
+  "inputs": {
+    "input_sha256": "bd144a449c130c04cb586fb349675869a4d7096998b4d133bf29a5b4a9d871a6",
+    "model_sha256": "d2df8535f8f7b27dd9959bc69d237aaf4fe9d0cc458998ef3ad41cdfb12337ca"
+  },
+  "details": {
+    "evidence_kind": "synthetic_demo_inference",
+    "backend": "numpy",
+    "model_sha256": "d2df8535f8f7b27dd9959bc69d237aaf4fe9d0cc458998ef3ad41cdfb12337ca",
+    "record": 100,
+    "seed": 1070,
+    "examples": 8,
+    "training_executed": false,
+    "warning": "Scores are not calibrated clinical probabilities.",
+    "golden_max_absolute_score_difference": 8.27528473523742e-08,
+    "golden_classes_match": true,
+    "accuracy_not_applicable": "Synthetic input has no clinical labels; this demo does not measure ECG accuracy."
+  },
+  "configuration_sha256": "caf9fead89f80fa7aa248c8af1c699cf55229eb38b9df39caaf58d1af4f910c7",
+  "outputs_sha256": {
+    "inference.json": "6db1ba0e2f8912f006111434eebaaadd4c0e314e8689dbc032596300281ce9ea",
+    "predictions.csv": "d8fd6038efc1e35c988ecda8f4377d1e782d72fd1376d34ef19b7c7647e5bc99",
+    "predictions.npz": "1b87b4a1514f52ce6eafd2a48210db176e20662c255f13863aa175a6ad88a721"
+  }
+}

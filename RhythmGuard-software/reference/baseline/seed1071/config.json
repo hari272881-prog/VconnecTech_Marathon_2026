@@ -1,0 +1,10 @@
+{
+  "option": "original",
+  "seed": 1071,
+  "parameters": 1223,
+  "plan_sha256": "6cebf4e5825abad7a3ee4706631d34b3a6866181110e8bd6687dfa08f0bbfef7",
+  "source_sha256": "c676876805f19828242c4edbee8819de00879453cb1dd549897a8f30a0dad7b3",
+  "isolated": true,
+  "site_disabled": true,
+  "offline_audit": "C:\\Users\\hari2\\Documents\\Codex\\2026-11-22\\new-chat-2\\outputs\\model6_record_swap_5min\\offline_audits\\network_guard_24540.jsonl"
+}

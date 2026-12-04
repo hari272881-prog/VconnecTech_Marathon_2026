@@ -1,0 +1,227 @@
+{
+  "status": "PASS",
+  "verification_kind": "saved_artifacts_and_stored_prediction_metrics",
+  "native_inference_executed": false,
+  "training_executed": false,
+  "global_models": 3,
+  "personalized_models": 66,
+  "test_beats_per_seed": 41471,
+  "checksum_files_checked": 553,
+  "per_seed": [
+    {
+      "seed": 1070,
+      "examples": 41471,
+      "class_counts": [
+        30457,
+        11014
+      ],
+      "accuracy_percent": 97.02201538424441,
+      "balanced_accuracy_percent": 95.01657306210981,
+      "macro_f1_percent": 96.08991849347295,
+      "N_F1": 97.99899544710705,
+      "non_N_F1": 94.18084153983885,
+      "non_N_precision": 97.89401508472916,
+      "non_N_recall": 90.73905937897221,
+      "weighted_f1_percent": 96.98495799600502,
+      "MCC": 0.9230357944266889,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          30242,
+          215
+        ],
+        [
+          1020,
+          9994
+        ]
+      ],
+      "absent_true_classes": [],
+      "absent_class_rule": "Fixed-label macro metrics use zero recall/F1 for an absent class; inspect support."
+    },
+    {
+      "seed": 1071,
+      "examples": 41471,
+      "class_counts": [
+        30457,
+        11014
+      ],
+      "accuracy_percent": 96.86769067541174,
+      "balanced_accuracy_percent": 95.2302888879963,
+      "macro_f1_percent": 95.92283806337576,
+      "N_F1": 97.88557011475544,
+      "non_N_F1": 93.96010601199609,
+      "non_N_precision": 96.29276660630896,
+      "non_N_recall": 91.73778826947522,
+      "weighted_f1_percent": 96.84303288083797,
+      "MCC": 0.9189649150162399,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          30068,
+          389
+        ],
+        [
+          910,
+          10104
+        ]
+      ],
+      "absent_true_classes": [],
+      "absent_class_rule": "Fixed-label macro metrics use zero recall/F1 for an absent class; inspect support."
+    },
+    {
+      "seed": 1072,
+      "examples": 41471,
+      "class_counts": [
+        30457,
+        11014
+      ],
+      "accuracy_percent": 96.21663331002387,
+      "balanced_accuracy_percent": 94.74646877775852,
+      "macro_f1_percent": 95.11092822616887,
+      "N_F1": 97.43598123968428,
+      "non_N_F1": 92.78587521265345,
+      "non_N_precision": 93.99161620866326,
+      "non_N_recall": 91.61067731977484,
+      "weighted_f1_percent": 96.20099130016709,
+      "MCC": 0.9023606810884579,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          29812,
+          645
+        ],
+        [
+          924,
+          10090
+        ]
+      ],
+      "absent_true_classes": [],
+      "absent_class_rule": "Fixed-label macro metrics use zero recall/F1 for an absent class; inspect support."
+    }
+  ],
+  "aggregate": {
+    "accuracy_percent": {
+      "mean": 96.70211312322665,
+      "sample_sd": 0.4274599580190474
+    },
+    "balanced_accuracy_percent": {
+      "mean": 94.99777690928822,
+      "sample_sd": 0.2424571019547424
+    },
+    "macro_f1_percent": {
+      "mean": 95.70789492767254,
+      "sample_sd": 0.5236944715752551
+    },
+    "N_F1": {
+      "mean": 97.77351560051558,
+      "sample_sd": 0.2977640174049212
+    },
+    "non_N_F1": {
+      "mean": 93.64227425482947,
+      "sample_sd": 0.7498303360714342
+    },
+    "non_N_precision": {
+      "mean": 96.05946596656713,
+      "sample_sd": 1.9616322637941255
+    },
+    "non_N_recall": {
+      "mean": 91.36250832274077,
+      "sample_sd": 0.5436503816774304
+    },
+    "weighted_f1_percent": {
+      "mean": 96.6763273923367,
+      "sample_sd": 0.41772477179130485
+    },
+    "MCC": {
+      "mean": 0.914787130177129,
+      "sample_sd": 0.010952419481950268
+    }
+  },
+  "qualifications": [
+    "supervised patient-specific adaptation",
+    "prior DS2 exposure; exploratory evaluation",
+    "DS1 201 and DS2 202 are the same subject",
+    "annotation-based R peaks; post-RR requires the next beat",
+    "poor J/j detection",
+    "float32 software; no FPGA, fixed-point or ternary performance claim"
+  ],
+  "annotation_detection": [
+    {
+      "annotation": "A",
+      "test_support_per_seed": 1508,
+      "correct_binary_label_recall_mean_percent": 79.73032714412024,
+      "sample_sd_percent": 1.2052436675699014,
+      "interpretation": "Predicted non-N; not subtype recognition"
+    },
+    {
+      "annotation": "E",
+      "test_support_per_seed": 1,
+      "correct_binary_label_recall_mean_percent": 0.0,
+      "sample_sd_percent": 0.0,
+      "interpretation": "Predicted non-N; not subtype recognition"
+    },
+    {
+      "annotation": "F",
+      "test_support_per_seed": 287,
+      "correct_binary_label_recall_mean_percent": 46.225319396051106,
+      "sample_sd_percent": 1.6466256537465525,
+      "interpretation": "Predicted non-N; not subtype recognition"
+    },
+    {
+      "annotation": "J",
+      "test_support_per_seed": 51,
+      "correct_binary_label_recall_mean_percent": 7.843137254901961,
+      "sample_sd_percent": 10.3754953375082,
+      "interpretation": "Predicted non-N; not subtype recognition"
+    },
+    {
+      "annotation": "L",
+      "test_support_per_seed": 3435,
+      "correct_binary_label_recall_mean_percent": 99.01989325570112,
+      "sample_sd_percent": 0.3876755818619821,
+      "interpretation": "Predicted non-N; not subtype recognition"
+    },
+    {
+      "annotation": "N",
+      "test_support_per_seed": 30457,
+      "correct_binary_label_recall_mean_percent": 98.63304549583567,
+      "sample_sd_percent": 0.7101788604466788,
+      "interpretation": "Predicted N"
+    },
+    {
+      "annotation": "Q",
+      "test_support_per_seed": 7,
+      "correct_binary_label_recall_mean_percent": 76.19047619047619,
+      "sample_sd_percent": 8.24786098842322,
+      "interpretation": "Predicted non-N; not subtype recognition"
+    },
+    {
+      "annotation": "R",
+      "test_support_per_seed": 2781,
+      "correct_binary_label_recall_mean_percent": 95.27747812537457,
+      "sample_sd_percent": 0.7681395167211914,
+      "interpretation": "Predicted non-N; not subtype recognition"
+    },
+    {
+      "annotation": "V",
+      "test_support_per_seed": 2684,
+      "correct_binary_label_recall_mean_percent": 98.36065573770492,
+      "sample_sd_percent": 0.2957248112218279,
+      "interpretation": "Predicted non-N; not subtype recognition"
+    },
+    {
+      "annotation": "a",
+      "test_support_per_seed": 47,
+      "correct_binary_label_recall_mean_percent": 56.737588652482266,
+      "sample_sd_percent": 8.858153189217585,
+      "interpretation": "Predicted non-N; not subtype recognition"
+    },
+    {
+      "annotation": "j",
+      "test_support_per_seed": 213,
+      "correct_binary_label_recall_mean_percent": 0.3129890453834116,
+      "sample_sd_percent": 0.27105646440827497,
+      "interpretation": "Predicted non-N; not subtype recognition"
+    }
+  ],
+  "evidence_kind": "recomputed_from_packaged_saved_predictions",
+  "new_inference_executed": false,
+  "new_training_executed": false
+}

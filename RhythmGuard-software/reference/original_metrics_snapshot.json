@@ -1,0 +1,211 @@
+{
+  "original5min": {
+    "all_post5min": {
+      "examples": 41471,
+      "aggregate": {
+        "accuracy_percent": {
+          "mean": 96.70211312322665,
+          "sample_sd": 0.4274599580190474
+        },
+        "balanced_accuracy_percent": {
+          "mean": 94.99777690928822,
+          "sample_sd": 0.2424571019547424
+        },
+        "macro_f1_percent": {
+          "mean": 95.70789492767254,
+          "sample_sd": 0.5236944715752551
+        },
+        "weighted_f1_percent": {
+          "mean": 96.6763273923367,
+          "sample_sd": 0.41772477179130485
+        },
+        "MCC": {
+          "mean": 0.914787130177129,
+          "sample_sd": 0.010952419481950268
+        },
+        "N_F1": {
+          "mean": 97.77351560051558,
+          "sample_sd": 0.2977640174049212
+        },
+        "non_N_F1": {
+          "mean": 93.64227425482947,
+          "sample_sd": 0.7498303360714342
+        },
+        "non_N_precision": {
+          "mean": 96.05946596656713,
+          "sample_sd": 1.9616322637941255
+        },
+        "non_N_recall": {
+          "mean": 91.36250832274077,
+          "sample_sd": 0.5436503816774304
+        }
+      }
+    },
+    "same_post10min": {
+      "examples": 33321,
+      "aggregate": {
+        "accuracy_percent": {
+          "mean": 96.42867861108608,
+          "sample_sd": 0.479980677459335
+        },
+        "balanced_accuracy_percent": {
+          "mean": 94.71887461462495,
+          "sample_sd": 0.2763239956401831
+        },
+        "macro_f1_percent": {
+          "mean": 95.3707650423434,
+          "sample_sd": 0.5799458714447022
+        },
+        "weighted_f1_percent": {
+          "mean": 96.40321439611392,
+          "sample_sd": 0.4664538184101531
+        },
+        "MCC": {
+          "mean": 0.9080138970598272,
+          "sample_sd": 0.012115883802502994
+        },
+        "N_F1": {
+          "mean": 97.5835549643211,
+          "sample_sd": 0.3369154223725015
+        },
+        "non_N_F1": {
+          "mean": 93.15797512036568,
+          "sample_sd": 0.8234238119252877
+        },
+        "non_N_precision": {
+          "mean": 95.3920099808045,
+          "sample_sd": 2.2786360819392715
+        },
+        "non_N_recall": {
+          "mean": 91.05434904917296,
+          "sample_sd": 0.7614302766160533
+        }
+      }
+    }
+  },
+  "per_seed": [
+    {
+      "seed": 1070,
+      "cohort": "all_post5min",
+      "examples": 41471,
+      "counts": [
+        30457,
+        11014
+      ],
+      "accuracy_percent": 97.02201538424441,
+      "balanced_accuracy_percent": 95.01657306210981,
+      "macro_f1_percent": 96.08991849347295,
+      "weighted_f1_percent": 96.98495799600502,
+      "MCC": 0.9230357944266889,
+      "N_F1": 97.99899544710705,
+      "non_N_F1": 94.18084153983885,
+      "non_N_precision": 97.89401508472916,
+      "non_N_recall": 90.73905937897221
+    },
+    {
+      "seed": 1070,
+      "cohort": "same_post10min",
+      "examples": 33321,
+      "accuracy_percent": 96.76780408751237,
+      "balanced_accuracy_percent": 94.67088017765533,
+      "macro_f1_percent": 95.76473148664437,
+      "weighted_f1_percent": 96.72642177559942,
+      "MCC": 0.9166076947360959,
+      "N_F1": 97.8258675333589,
+      "non_N_F1": 93.70359543992984,
+      "non_N_precision": 97.51764419566804,
+      "non_N_recall": 90.17666254078992
+    },
+    {
+      "seed": 1071,
+      "cohort": "all_post5min",
+      "examples": 41471,
+      "counts": [
+        30457,
+        11014
+      ],
+      "accuracy_percent": 96.86769067541174,
+      "balanced_accuracy_percent": 95.2302888879963,
+      "macro_f1_percent": 95.92283806337576,
+      "weighted_f1_percent": 96.84303288083797,
+      "MCC": 0.9189649150162399,
+      "N_F1": 97.88557011475544,
+      "non_N_F1": 93.96010601199609,
+      "non_N_precision": 96.29276660630896,
+      "non_N_recall": 91.73778826947522
+    },
+    {
+      "seed": 1071,
+      "cohort": "same_post10min",
+      "examples": 33321,
+      "accuracy_percent": 96.63875633984574,
+      "balanced_accuracy_percent": 95.01605190390836,
+      "macro_f1_percent": 95.642748817304,
+      "weighted_f1_percent": 96.61474862603896,
+      "MCC": 0.9132775746394759,
+      "N_F1": 97.7259806708357,
+      "non_N_F1": 93.55951696377228,
+      "non_N_precision": 95.67211572386216,
+      "non_N_recall": 91.53820186789693
+    },
+    {
+      "seed": 1072,
+      "cohort": "all_post5min",
+      "examples": 41471,
+      "counts": [
+        30457,
+        11014
+      ],
+      "accuracy_percent": 96.21663331002387,
+      "balanced_accuracy_percent": 94.74646877775852,
+      "macro_f1_percent": 95.11092822616887,
+      "weighted_f1_percent": 96.20099130016709,
+      "MCC": 0.9023606810884579,
+      "N_F1": 97.43598123968428,
+      "non_N_F1": 92.78587521265345,
+      "non_N_precision": 93.99161620866326,
+      "non_N_recall": 91.61067731977484
+    },
+    {
+      "seed": 1072,
+      "cohort": "same_post10min",
+      "examples": 33321,
+      "accuracy_percent": 95.87947540590018,
+      "balanced_accuracy_percent": 94.46969176231114,
+      "macro_f1_percent": 94.70481482308182,
+      "weighted_f1_percent": 95.86847278670339,
+      "MCC": 0.8941564218039095,
+      "N_F1": 97.19881668876874,
+      "non_N_F1": 92.21081295739491,
+      "non_N_precision": 92.9862700228833,
+      "non_N_recall": 91.448182738832
+    }
+  ],
+  "verification": [
+    {
+      "seed": 1070,
+      "all22_save_reload_checks": true,
+      "saved_model_hashes": true,
+      "test_IDs": true,
+      "validation_selection": true,
+      "same33321_targets_aligned": true
+    },
+    {
+      "seed": 1071,
+      "all22_save_reload_checks": true,
+      "saved_model_hashes": true,
+      "test_IDs": true,
+      "validation_selection": true,
+      "same33321_targets_aligned": true
+    },
+    {
+      "seed": 1072,
+      "all22_save_reload_checks": true,
+      "saved_model_hashes": true,
+      "test_IDs": true,
+      "validation_selection": true,
+      "same33321_targets_aligned": true
+    }
+  ],
+  "swapped_completed_runs": 0
+}

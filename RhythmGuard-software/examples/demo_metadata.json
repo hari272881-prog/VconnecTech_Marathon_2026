@@ -1,0 +1,8 @@
+{
+  "kind": "synthetic technical demo; no clinical labels or accuracy claim",
+  "synthetic_seed": 20261204,
+  "model_seed": 1070,
+  "model_record": 100,
+  "original_sample_-1": "No original ECG sample exists for these synthetic inputs.",
+  "expected_scores_source": "Fresh native TensorFlow execution in packaging validation."
+}

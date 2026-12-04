@@ -1,0 +1,45 @@
+{
+  "record": 214,
+  "seed": 1071,
+  "selected": {
+    "epoch": 40,
+    "macro_f1_percent": 49.30555555555556,
+    "validation": {
+      "examples": 73,
+      "accuracy_percent": 97.26027397260275,
+      "balanced_accuracy_percent": 97.26027397260275,
+      "macro_f1_percent": 49.30555555555556,
+      "MCC": 0.0,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          71
+        ]
+      ],
+      "per_class": {
+        "N_only": {
+          "support": 0,
+          "precision_percent": 0.0,
+          "recall_percent": 0.0,
+          "f1_percent": 0.0
+        },
+        "non_N": {
+          "support": 73,
+          "precision_percent": 100.0,
+          "recall_percent": 97.26027397260275,
+          "f1_percent": 98.61111111111111
+        }
+      }
+    }
+  },
+  "global_sha256": "02ab4c95d117166c2131ce96a7b7efad9ffa8991113ceca16b799c91cfd31489",
+  "personalized_sha256": "692f59ae98e4af5781cbb2a3cafa095e21b107fa000a79fa7a4208e11de1ecc9",
+  "adaptation_seconds": 300,
+  "optimizer_updates": 240,
+  "test_used_for_selection": false,
+  "plan_sha256": "6cebf4e5825abad7a3ee4706631d34b3a6866181110e8bd6687dfa08f0bbfef7"
+}

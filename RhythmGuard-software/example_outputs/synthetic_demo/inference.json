@@ -1,0 +1,13 @@
+{
+  "evidence_kind": "synthetic_demo_inference",
+  "backend": "numpy",
+  "model_sha256": "d2df8535f8f7b27dd9959bc69d237aaf4fe9d0cc458998ef3ad41cdfb12337ca",
+  "record": 100,
+  "seed": 1070,
+  "examples": 8,
+  "training_executed": false,
+  "warning": "Scores are not calibrated clinical probabilities.",
+  "golden_max_absolute_score_difference": 8.27528473523742e-08,
+  "golden_classes_match": true,
+  "accuracy_not_applicable": "Synthetic input has no clinical labels; this demo does not measure ECG accuracy."
+}

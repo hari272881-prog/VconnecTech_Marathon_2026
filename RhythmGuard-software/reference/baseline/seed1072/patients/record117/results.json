@@ -1,0 +1,70 @@
+{
+  "record": 117,
+  "selected_epochs": 1,
+  "test": {
+    "examples": 1282,
+    "accuracy_percent": 99.9219968798752,
+    "balanced_accuracy_percent": 50.0,
+    "macro_f1_percent": 49.9804916113929,
+    "MCC": 0.0,
+    "confusion_matrix_true_rows_predicted_columns": [
+      [
+        1281,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "per_class": {
+      "N_only": {
+        "support": 1281,
+        "precision_percent": 99.9219968798752,
+        "recall_percent": 100.0,
+        "f1_percent": 99.9609832227858
+      },
+      "non_N": {
+        "support": 1,
+        "precision_percent": 0.0,
+        "recall_percent": 0.0,
+        "f1_percent": 0.0
+      }
+    }
+  },
+  "global_test": {
+    "examples": 1282,
+    "accuracy_percent": 99.84399375975039,
+    "balanced_accuracy_percent": 49.96096799375488,
+    "macro_f1_percent": 49.96096799375488,
+    "MCC": -0.00078064012490242,
+    "confusion_matrix_true_rows_predicted_columns": [
+      [
+        1280,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "per_class": {
+      "N_only": {
+        "support": 1281,
+        "precision_percent": 99.92193598750976,
+        "recall_percent": 99.92193598750976,
+        "f1_percent": 99.92193598750976
+      },
+      "non_N": {
+        "support": 1,
+        "precision_percent": 0.0,
+        "recall_percent": 0.0,
+        "f1_percent": 0.0
+      }
+    }
+  },
+  "global_sha256": "a4d93d70b0d79e775793a5990d3f4a3b4ff338f3d17b3c57bc13e67b0a7a0d67",
+  "personalized_sha256": "3de533661f539f9b9fbc960ae375559b01130b934981f220b9450aa4575bf0bf",
+  "reload_verified": true,
+  "test_used_for_selection": false
+}
